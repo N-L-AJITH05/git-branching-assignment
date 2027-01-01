@@ -1,2 +1,2 @@
 # git-branching-assignment
-Status: initial
+Status: docs updated
